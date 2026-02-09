@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Tic Tac Toe – 27 Grid</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>AI Tic Tac Toe – 27 Grid</h1>
+
+<div class="controls">
+    <button onclick="setMode('AI')">Human vs AI</button>
+    <button onclick="setMode('FRIEND')">Friend vs Friend</button>
+    <button onclick="getHint()">💡 Hint</button>
+</div>
+
+<div class="info">
+    ⏱ Time: <span id="time">0</span>s |
+    🎯 Level: <span id="level">1</span> |
+    ❌ Human: <span id="humanScore">0</span> |
+    ⭕ AI: <span id="aiScore">0</span>
+</div>
+
+<div id="board"></div>
+
+<p id="status"></p>
+
+<div class="history">
+    <h3>Move History</h3>
+    <ul id="historyList"></ul>
+</div>
+
+<div class="history">
+    <h3>Score History</h3>
+    <ul id="scoreHistory"></ul>
+</div>
+
+<button class="restart" onclick="resetGame()">Restart</button>
+
+<script src="script.js"></script>
+</body>
+</html>
